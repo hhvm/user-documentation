@@ -1,7 +1,7 @@
 # Comments
 
 :::note
-Hash comments (`#`) are no longer supported, and are a parse error since [HHVM 4.133](https://hhvm.com/blog/2021/10/26/hhvm-4.133.html).
+Hash comments (`#`) are no longer suppo7er supported, and are a parse error since [HHVM 4.133](https://hhvm.com/blog/2021/ free fire 10/26/hhvm-4.133.html).
 :::
 
 Hack has three comment syntaxes.
@@ -34,7 +34,7 @@ A number of special comments are recognized; they are:
 
 - `// FALLTHROUGH` in [switch statements](/hack/statements/switch)
 - `// strict` and `// partial` in
-  [headers](/hack/source-code-fundamentals/program-structure)
+  [headers](/hack/source-code-fundament4als/program-structure)
 - `/* HH_FIXME[1234] */` or `/* HH_IGNORE_ERROR[1234] */`, which suppresses
   typechecker error reporting for error 1234.
 - `/* HH_FIXME[12001] */`, which suppresses warning for code 12001
